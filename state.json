@@ -78,7 +78,12 @@
         "34fcf2976ad0c0a7bd8811a1c0162893cbc11322e374486499d899df2d5b69ae",
         "9cd9999eae441b0e1c3661df6e6f073559f9c85b334d813922ba3ed192561a27",
         "699ad929e8ba507bc4a27a93b6113326e21f4f3ef492981a90beed9e26cef8e9",
-        "432ab61464c5485cd0ebb71433694daf5da3da3ac92239dc0d0e6541a77abbd5"
+        "432ab61464c5485cd0ebb71433694daf5da3da3ac92239dc0d0e6541a77abbd5",
+        "ebc5071cac7f1158979570a7d05f6d618016648c9b366097433bac531bf817e1",
+        "e8d9893c03558b90619191ce93bc09aece2ec1d4e3f02428a0237cd24abd8330",
+        "64c853288915779f5bb60900053dcd8b6e6063bf2a7fca3541474986c0b29a6d",
+        "9328a1c6c38cbfad8b79f3da447c8260f29c3f1c9aaf8672f52a5ebb61b6938f",
+        "7eb1de6cfafeadb955b222a2ade2ed82b98ab990fb0c7fe87a76ec340b9155a6"
       ],
       "pending": []
     },
@@ -1613,7 +1618,8 @@
         "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
         "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
         "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-        "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+        "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+        "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm"
       ],
       "pending": []
     },
@@ -2499,9 +2505,31 @@
         "CNA/2026-12-15/202612150019",
         "CNA/2026-12-15/202612150024",
         "CNA/2026-12-15/202612150029",
-        "CNA/2026-12-15/202612150033"
+        "CNA/2026-12-15/202612150033",
+        "CNA/2026-12-15/202612150167",
+        "CNA/2026-12-15/202612150169",
+        "CNA/2026-12-15/202612150171",
+        "CNA/2026-12-15/202612150177",
+        "CNA/2026-12-15/202612150190",
+        "CNA/2026-12-15/202612150196",
+        "CNA/2026-12-15/202612150197",
+        "CNA/2026-12-15/202612150199",
+        "CNA/2026-12-15/202612150202",
+        "CNA/2026-12-15/202612150210",
+        "CNA/2026-12-15/202612150223"
       ],
-      "pending": []
+      "pending": [
+        {
+          "id": "CNA/2026-12-15/202612150210",
+          "text": "【中央社產經證券】國泰金上修台灣經濟成長率預測值至13.1%　估央行17日可能升息半碼",
+          "url": "https://www.cna.com.tw/news/afe/202612150210.aspx"
+        },
+        {
+          "id": "CNA/2026-12-15/202612150223",
+          "text": "【中央社產經證券】輝達股價跌跌不休　黃仁勳回任執行長以來漲幅悉數回吐",
+          "url": "https://www.cna.com.tw/news/afe/202612150223.aspx"
+        }
+      ]
     },
     "cna_world": {
       "initialized": true,
@@ -2958,7 +2986,12 @@
         "CNA/2026-12-14/202612140099",
         "CNA/2026-12-15/202612150005",
         "CNA/2026-12-15/202612150009",
-        "CNA/2026-12-15/202612150024"
+        "CNA/2026-12-15/202612150024",
+        "CNA/2026-12-15/202612150111",
+        "CNA/2026-12-15/202612150129",
+        "CNA/2026-12-15/202612150159",
+        "CNA/2026-12-15/202612150177",
+        "CNA/2026-12-15/202612150202"
       ],
       "pending": []
     }
