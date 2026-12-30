@@ -117,7 +117,9 @@
         "25485035edb95051d4141e5e57b53baf4d35d2e47de4a932b317eb67176298c4",
         "7cde204b92db23749727834d7aa1757b9ab7ecd3721c9b38fd4d7086947e51ba",
         "dfea7ddd10072fe940330e40c7d140edbd236ed2fbc58a233d2dfaf41f23f502",
-        "d36d988aad8f7c6cc050d14cf98d7bbdc02a44b8a5c8e23a21757ef1a8af9265"
+        "d36d988aad8f7c6cc050d14cf98d7bbdc02a44b8a5c8e23a21757ef1a8af9265",
+        "e63962b333f424040995223c7d1da5e5b05a849c1e3511a2451009d9acedec6f",
+        "ac76b2b3bd8536de40aaa8e094eb0957fce1af285418d849e143f2b5d420bee2"
       ],
       "pending": []
     },
@@ -1626,7 +1628,8 @@
         "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
         "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
         "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
       ],
       "pending": []
     },
@@ -2775,7 +2778,9 @@
         "CNA/2026-12-30/202612300260",
         "CNA/2026-12-30/202612300269",
         "CNA/2026-12-30/202612300271",
-        "CNA/2026-12-30/202612300320"
+        "CNA/2026-12-30/202612300320",
+        "CNA/2026-12-31/202612310005",
+        "CNA/2026-12-31/202612310006"
       ],
       "pending": []
     },
@@ -3392,7 +3397,10 @@
         "CNA/2026-12-30/202612300128",
         "CNA/2026-12-30/202612300179",
         "CNA/2026-12-30/202612300241",
-        "CNA/2026-12-30/202612300253"
+        "CNA/2026-12-30/202612300253",
+        "CNA/2026-12-30/202612300324",
+        "CNA/2026-12-31/202612310003",
+        "CNA/2026-12-31/202612310005"
       ],
       "pending": []
     }
